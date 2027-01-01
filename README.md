@@ -1,5 +1,7 @@
 # bitcoin2050-snapshot
 
+[![tests](https://github.com/bitcoin-2050/snapshot/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/bitcoin-2050/snapshot/actions/workflows/tests.yml) [![crates.io](https://img.shields.io/crates/v/bitcoin2050-snapshot)](https://crates.io/crates/bitcoin2050-snapshot) [![docs.rs](https://img.shields.io/docsrs/bitcoin2050-snapshot)](https://docs.rs/bitcoin2050-snapshot) [![license](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](https://github.com/bitcoin-2050/snapshot/blob/main/LICENSE)
+
 ![bitcoin2050-snapshot reads the file where a Bitcoin node wrote all its unspent coins, 164 million at block 935,000, and checks that it is true.](https://bitcoin2050.org/pictures/snapshot/cover.svg)
 
 A Bitcoin node can write all the coins that nobody has spent yet into one file: a snapshot. With it you know the state of the whole network at one block, without reading every block since 2009. This crate reads these files, checks that they are true, and writes them.
